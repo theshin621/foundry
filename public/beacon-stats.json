@@ -1,20 +1,20 @@
 {
- "fetched_utc": "2026-12-07T10:23:47Z",
+ "fetched_utc": "2026-12-08T12:15:28Z",
  "http": 200,
  "ok": true,
  "provenance": {
   "head_branch": "main",
-  "head_sha": "fcb7d5f98abad7309f93fa8381e90b0a66d2e52e",
+  "head_sha": "93aad247fdd2d41473078d9b6ce8800380bdf85b",
   "repo": "theshin621/foundry",
   "run_attempt": 1,
-  "run_id": 47799692552,
-  "run_url": "https://github.com/theshin621/foundry/actions/runs/47799692552",
+  "run_id": 48057748873,
+  "run_url": "https://github.com/theshin621/foundry/actions/runs/48057748873",
   "runner": "ubuntu-latest",
   "workflow_path": ".github/workflows/beacon-stats.yml"
  },
  "source_url": "https://tailorfarms.com/_b/stats",
  "stats": {
-  "generated": "2026-12-07T10:23:47.909Z",
+  "generated": "2026-12-08T12:15:29.012Z",
   "paths": {
    "/": {
     "2026-12-01": 1,
@@ -27,8 +27,8 @@
   },
   "window": {
    "days": 10,
-   "from": "2026-11-28",
-   "to": "2026-12-07"
+   "from": "2026-11-29",
+   "to": "2026-12-08"
   }
  }
 }
